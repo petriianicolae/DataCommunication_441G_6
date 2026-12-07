@@ -1,0 +1,2 @@
+/home/claude/p6/repo/ns-3.48/build/scratch/ns3.48-p6-iot-optimized --nSensors=20 --nVideo=5 --scenario=mobility --rat=lte --variant=p1log --seed=1 --outputDir=/home/claude/p6/repo/results/p1
+lte_p1log_s20_v5_seed1: 36 s simulated in 35.6 s, peak RSS 48.7 MB

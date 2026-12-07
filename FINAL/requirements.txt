@@ -1,0 +1,7 @@
+# Python packages for scripts/analyse.py and scripts/plot_kpis.py (run.py needs only the standard library)
+# Ubuntu/Debian:  sudo apt install python3-pandas python3-matplotlib python3-scipy
+# or in a venv:   python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
+numpy
+pandas
+matplotlib
+scipy  # optional: exact t quantiles (a table is built in)

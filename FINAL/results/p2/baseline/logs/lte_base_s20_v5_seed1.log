@@ -1,0 +1,2 @@
+/home/cristi/DataCommunication_Claude_Standalone/ns-3.48/build/scratch/ns3.48-p6-iot-optimized --nSensors=20 --nVideo=5 --rat=lte --variant=base --seed=1 --outputDir=/home/cristi/DataCommunication_Claude_Standalone/results/p2
+lte_base_s20_v5_seed1: 36 s simulated in 39.2 s, peak RSS 45.9 MB

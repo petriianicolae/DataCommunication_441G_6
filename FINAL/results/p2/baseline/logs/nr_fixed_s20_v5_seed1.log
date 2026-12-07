@@ -1,0 +1,2 @@
+/home/cristi/DataCommunication_Claude_Standalone/ns-3.48/build/scratch/ns3.48-p6-iot-optimized --nSensors=20 --nVideo=5 --rlcBsrTimerMs=1 --nrUlAmc=shannon --rat=nr --variant=fixed --seed=1 --outputDir=/home/cristi/DataCommunication_Claude_Standalone/results/p2
+nr_fixed_s20_v5_seed1: 36 s simulated in 51.0 s, peak RSS 79.9 MB

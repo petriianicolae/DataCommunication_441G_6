@@ -1,0 +1,2 @@
+/home/cristi/DataCommunication_Claude_Standalone/ns-3.48/build/scratch/ns3.48-p6-iot-optimized --nSensors=20 --nVideo=5 --rat=nr --variant=asis --seed=1 --outputDir=/home/cristi/DataCommunication_Claude_Standalone/results/p2
+nr_asis_s20_v5_seed1: 36 s simulated in 55.3 s, peak RSS 80.8 MB
